@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="zed-engine-co">
+    <output-path>$PROJECT_DIR$/zed-engine-co/build/libs</output-path>
+    <root id="archive" name="zed-engine-co.jar">
+      <element id="module-output" name="Z-UTILITY.zed-engine-co.androidMain" />
+    </root>
+  </artifact>
+</component>
